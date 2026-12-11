@@ -1,4 +1,4 @@
-# batman2-tweaks
+# lego-batman2-tweaks
 
 > **Hecho con IA.** Todo lo técnico de este repositorio lo hizo Claude, el asistente de IA de Anthropic: la
 > ingeniería inversa, el código y la documentación. Trabajamos juntos sobre el juego en vivo: yo probé cada paso y
@@ -9,7 +9,7 @@
 
 [English](README.md) · **Español**
 
-**batman2-tweaks** es un mod para **LEGO Batman 2: DC Super Heroes** (PC, versión de Steam, `LEGOBatman2.exe`).
+**lego-batman2-tweaks** es un mod para **LEGO Batman 2: DC Super Heroes** (PC, versión de Steam, `LEGOBatman2.exe`).
 Por ahora quita los **tirones del hub** (Gotham) cuando juegas a más de 30 FPS.
 
 Es el comienzo del mod: más adelante se sumarán otras mejoras, como la corrección para pantallas panorámicas.
@@ -23,7 +23,7 @@ propio juego: **mientras se está cargando algo, cambia su objetivo a 60 FPS, y 
 casi siempre hay algo cargándose, si juegas a 120 FPS el juego cae a 30 una y otra vez, y vuelve a subir. Eso se
 siente como tirones constantes y muy bruscos.
 
-batman2-tweaks hace que el limitador ya no cambie su objetivo durante las cargas. La carga sigue igual; solo que el
+lego-batman2-tweaks hace que el limitador ya no cambie su objetivo durante las cargas. La carga sigue igual; solo que el
 juego ya no se frena mientras tanto.
 
 Probado en el hub a 120 FPS: sin tirones, completamente fluido.

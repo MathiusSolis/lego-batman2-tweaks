@@ -1,4 +1,4 @@
-# batman2-tweaks
+# lego-batman2-tweaks
 
 > **Made with AI.** All the technical work in this repository was done by Claude, Anthropic's AI assistant: the
 > reverse engineering, the code and the documentation. We worked on the live game together: I tested every step and
@@ -9,7 +9,7 @@
 
 **English** · [Español](README.es.md)
 
-**batman2-tweaks** is a mod for **LEGO Batman 2: DC Super Heroes** (PC, Steam version, `LEGOBatman2.exe`). For now
+**lego-batman2-tweaks** is a mod for **LEGO Batman 2: DC Super Heroes** (PC, Steam version, `LEGOBatman2.exe`). For now
 it removes the **hitches in the hub** (Gotham) when you play above 30 fps.
 
 This is where the mod starts: more improvements will follow, such as a fix for wide screens.
@@ -23,7 +23,7 @@ limiter: **while something is loading, it switches its target to 60 fps, and in 
 almost always loading in the hub, at 120 fps the game drops to 30 again and again and climbs back up. That feels like
 constant, very sharp hitches.
 
-batman2-tweaks makes the limiter keep its target while loading. Loading works just the same; the game simply no
+lego-batman2-tweaks makes the limiter keep its target while loading. Loading works just the same; the game simply no
 longer slows down meanwhile.
 
 Tested in the hub at 120 fps: no hitches, completely smooth.
