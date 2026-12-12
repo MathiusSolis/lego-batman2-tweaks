@@ -31,6 +31,8 @@ Tested in the hub at 120 fps: no hitches, completely smooth.
 ## Coming later
 
 - A fix for wide screens (16:9 up to 32:9): on very wide screens the HUD and menus break.
+- A **camera field-of-view (FOV)** setting, like the one in
+  [pirates-tweaks](https://github.com/MathiusSolis/pirates-tweaks): useful on wide screens, where the view can feel too tight.
 
 ## Store versions
 

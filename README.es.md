@@ -31,6 +31,9 @@ Probado en el hub a 120 FPS: sin tirones, completamente fluido.
 ## Próximamente
 
 - Corrección para pantallas panorámicas (de 16:9 a 32:9): en pantallas muy anchas se rompen el HUD y los menús.
+- Un ajuste del **campo de visión (FOV)** de la cámara, como el de
+  [pirates-tweaks](https://github.com/MathiusSolis/pirates-tweaks): útil en pantallas panorámicas, donde la vista puede
+  sentirse demasiado cerrada.
 
 ## Versiones de las tiendas
 
