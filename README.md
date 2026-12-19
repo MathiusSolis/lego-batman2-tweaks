@@ -16,7 +16,18 @@ This is where the mod starts: more improvements will follow, such as a fix for w
 
 ## What it fixes
 
-### Hitches in the hub
+### Stuttering
+
+> [!NOTE]
+> **The hitches have nothing to do with the frame rate itself**, but with how the game works inside: its frame limiter
+> lowers its target while something loads. That is what the mod fixes. Whether you play at 60, 200 or 400 fps, they
+> happen just the same; only that the higher the rate, the more you notice them.
+>
+> Tested between 60 and 120 fps. At higher rates it should work just the same, as long as the game supports them: we
+> know of no documented limit, and if some very high rate causes problems, that will depend on the game and not on
+> this fix.
+
+#### Hitches in the hub
 
 While you move around Gotham, the game keeps loading parts of the city. The problem is in the game's own frame
 limiter: **while something is loading, it switches its target to 60 fps, and in practice to 30**. Since something is
@@ -27,8 +38,7 @@ from 120 to 30 all of a sudden.
 lego-batman2-tweaks makes the limiter keep its target while loading. Loading works just the same; the game simply no
 longer slows down meanwhile.
 
-The fix does not depend on the frame rate: it should work just the same at any rate the game supports. It was tested
-in the hub at 120 fps: no hitches, completely smooth.
+Tested in the hub at 120 fps: no hitches, completely smooth.
 
 ## Coming later
 

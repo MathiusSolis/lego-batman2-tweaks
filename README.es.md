@@ -16,7 +16,17 @@ Es el comienzo del mod: más adelante se sumarán otras mejoras, como la correcc
 
 ## Qué corrige
 
-### Tirones en el hub
+### Tirones (stuttering)
+
+> [!NOTE]
+> **Los tirones no tienen que ver con la tasa de FPS en sí**, sino con cómo trabaja el juego por dentro: su limitador
+> de FPS baja el objetivo mientras se carga algo. Eso es lo que corrige el mod. Juegues a 60, a 200 o a 400 FPS,
+> ocurren igual; solo que mientras más alta es la tasa, más se notan.
+>
+> Probado entre 60 y 120 FPS. A tasas mayores debería funcionar igual, siempre que el juego las soporte: no conocemos
+> un límite documentado, y si alguna tasa muy alta da problemas, dependerá del juego y no de esta corrección.
+
+#### Tirones en el hub
 
 Mientras te mueves por Gotham, el juego va cargando partes de la ciudad. El problema está en el limitador de FPS del
 propio juego: **mientras se está cargando algo, cambia su objetivo a 60 FPS, y en la práctica a 30**. Como en el hub
@@ -27,8 +37,7 @@ constantes y muy bruscos, y mientras más alta sea tu tasa de FPS, más se nota:
 lego-batman2-tweaks hace que el limitador ya no cambie su objetivo durante las cargas. La carga sigue igual; solo que el
 juego ya no se frena mientras tanto.
 
-La corrección no depende de la tasa de FPS: debería funcionar igual a cualquiera que el juego soporte. Se probó en el
-hub a 120 FPS: sin tirones, completamente fluido.
+Probado en el hub a 120 FPS: sin tirones, completamente fluido.
 
 ## Próximamente
 
