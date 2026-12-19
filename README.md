@@ -20,13 +20,15 @@ This is where the mod starts: more improvements will follow, such as a fix for w
 
 While you move around Gotham, the game keeps loading parts of the city. The problem is in the game's own frame
 limiter: **while something is loading, it switches its target to 60 fps, and in practice to 30**. Since something is
-almost always loading in the hub, at 120 fps the game drops to 30 again and again and climbs back up. That feels like
-constant, very sharp hitches.
+almost always loading in the hub, the game drops to 30 again and again and climbs back up. That feels like constant,
+very sharp hitches, and the higher your frame rate, the more you notice it: if you play at 120, for example, it goes
+from 120 to 30 all of a sudden.
 
 lego-batman2-tweaks makes the limiter keep its target while loading. Loading works just the same; the game simply no
 longer slows down meanwhile.
 
-Tested in the hub at 120 fps: no hitches, completely smooth.
+The fix does not depend on the frame rate: it should work just the same at any rate the game supports. It was tested
+in the hub at 120 fps: no hitches, completely smooth.
 
 ## Coming later
 

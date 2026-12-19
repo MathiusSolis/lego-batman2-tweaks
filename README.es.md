@@ -20,13 +20,15 @@ Es el comienzo del mod: más adelante se sumarán otras mejoras, como la correcc
 
 Mientras te mueves por Gotham, el juego va cargando partes de la ciudad. El problema está en el limitador de FPS del
 propio juego: **mientras se está cargando algo, cambia su objetivo a 60 FPS, y en la práctica a 30**. Como en el hub
-casi siempre hay algo cargándose, si juegas a 120 FPS el juego cae a 30 una y otra vez, y vuelve a subir. Eso se
-siente como tirones constantes y muy bruscos.
+casi siempre hay algo cargándose, el juego cae a 30 una y otra vez, y vuelve a subir. Eso se siente como tirones
+constantes y muy bruscos, y mientras más alta sea tu tasa de FPS, más se nota: si juegas a 120, por ejemplo, pasa de
+120 a 30 de golpe.
 
 lego-batman2-tweaks hace que el limitador ya no cambie su objetivo durante las cargas. La carga sigue igual; solo que el
 juego ya no se frena mientras tanto.
 
-Probado en el hub a 120 FPS: sin tirones, completamente fluido.
+La corrección no depende de la tasa de FPS: debería funcionar igual a cualquiera que el juego soporte. Se probó en el
+hub a 120 FPS: sin tirones, completamente fluido.
 
 ## Próximamente
 
