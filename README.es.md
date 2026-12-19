@@ -118,6 +118,18 @@ En otros sistemas sirve cualquier toolchain MinGW-w64 i686 (`i686-w64-mingw32-gc
 
 La historia completa está en [docs/RESEARCH.md](docs/RESEARCH.md) (en inglés).
 
+## Errores y colaboración
+
+Si encuentras un error, algo que no funciona bien o un problema nuevo del juego, por ejemplo a tasas de FPS altas, abre
+un [issue](https://github.com/MathiusSolis/lego-batman2-tweaks/issues) en este repositorio. Ayuda mucho que indiques:
+- en qué nivel y en qué momento ocurre;
+- a cuántos FPS juegas, y si es en Windows o Linux;
+- si también pasa sin el mod;
+- el archivo de registro del mod (`Batman2Tweaks.log`).
+
+Si quieres corregirlo tú, las pull requests son bienvenidas. La idea es reunir las mejoras aquí, para que les sirvan a
+todos.
+
 ## Relacionado
 
 El mismo tipo de correcciones para otros juegos LEGO:
